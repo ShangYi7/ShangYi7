@@ -1,6 +1,6 @@
 <!-- https://github.com/kyechan99/capsule-render -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=300&&section=header&text=你好呀&fontSize=90&fontAlign=50&fontAlignY=30&desc=我是%20ShangYi7!&descAlign=50&descSize=30&descAlignY=60&animation=twinkling" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=300&section=header&text=你好呀&fontSize=90&fontAlign=50&fontAlignY=30&desc=我是%20ShangYi7!&descAlign=50&descSize=30&descAlignY=60&animation=twinkling" />
 </p>
 
 <!-- https://github.com/DenverCoder1/readme-typing-svg -->
@@ -30,12 +30,12 @@
 
 <p align="center">
 <a href="https://discord.com/users/488001475906371586"><img src="https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white" /></a>
-<a href="https://instagram.com/https://www.instagram.com/shang_yi6/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" /></a>
+<a href="https://www.instagram.com/shang_yi6/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" /></a>
 <a href="https://www.taiwan.gov.tw"><img src="https://img.shields.io/badge/Taiwan-Taiwan?labelColor=%23CC0000&color=%23CC0000" /></a>
-<a href="https://wakatime.com/badge/user/cff26018-a8c8-472c-a69a-eed8c4fea7f9/project/14854ac8-4608-4763-a92c-853cb1f44533"><img src="https://wakatime.com/badge/user/cff26018-a8c8-472c-a69a-eed8c4fea7f9/project/14854ac8-4608-4763-a92c-853cb1f44533.svg" alt="wakatime"></a>
+<a href="https://wakatime.com/@cff26018-a8c8-472c-a69a-eed8c4fea7f9"><img src="https://wakatime.com/badge/user/cff26018-a8c8-472c-a69a-eed8c4fea7f9/project/14854ac8-4608-4763-a92c-853cb1f44533.svg" alt="wakatime"></a>
 </p>
 
 <!-- https://github.com/kyechan99/capsule-render -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=300&&section=footer&text=THE%20END&fontSize=90&fontAlign=50&fontAlignY=70&desc=好人一生平安&descAlign=50&descSize=30&descAlignY=40&animation=twinkling" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=300&section=footer&text=THE%20END&fontSize=90&fontAlign=50&fontAlignY=70&desc=好人一生平安&descAlign=50&descSize=30&descAlignY=40&animation=twinkling" />
 </p>
